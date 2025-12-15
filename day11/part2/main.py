@@ -5,6 +5,8 @@ f.close()
 
 from collections import defaultdict
 
+import utils.transport
+import utils.session
 adj_list = defaultdict(list)
 
 for line in input_str:
